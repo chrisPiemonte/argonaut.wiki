@@ -1,1 +1,1 @@
-Argonaut [Repository](https://github.com/chrisPiemonte/argonaut) and [Documentation](https://github.com/chrisPiemonte/Argument-Mining).
+Argonaut [repository](https://github.com/chrisPiemonte/argonaut) and [documentation](https://github.com/chrisPiemonte/Argument-Mining).
